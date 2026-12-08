@@ -1,4 +1,11 @@
-"""Entry for u-anhtan7d123-the-office-one-liner-open-0f603e8f: writes the judged text to /output/entry.txt."""
+"""Entry for u-anhtan7d123-the-office-one-liner-open-0f603e8f.
+
+An office one-liner written to /output/entry.txt. It takes the boss's
+"we're a family" literally — decisions by two people in another room,
+announced at dinner — then corrects itself with "sorry, the all-hands",
+so the punchline is the narrator slipping between home and office.
+The assert enforces the 280-character limit before writing.
+"""
 import os
 
 ENTRY = "My boss said we're a family, which explains why every decision is made by two people in another room and announced at dinner—sorry, the all-hands."
